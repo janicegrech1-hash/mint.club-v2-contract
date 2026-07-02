@@ -25,7 +25,7 @@
     "hardhat-interface-generator": "^0.0.6",
     "keccak256": "^1.0.6",
     "merkletreejs": "^0.3.11",
-    "solidity-coverage": "^0.8.5",
+    "solidity-coverage": "^0.8.17",
     "web3": "^4.3.0"
   }
 }
